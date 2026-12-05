@@ -30,7 +30,7 @@ The briefs add John Bolton's surrender date, India's Sensex, Sudan, the Horn of 
 
 ## How it works
 
-`main.py` is the whole program: it copies the finished poster, `entry.png`, to `/output/entry.png` and verifies the copy byte for byte. No network, no randomness, no clock: two runs produce byte-identical output. The poster is a 1024 × 1024 JPEG (400,615 bytes) composed as an illustrated broadsheet front page, with a 90 px date, a six-figure numbers strip and thirteen illustrated cards, so the day, the key figures and the top stories stay legible at small sizes. Its scenes are editorial illustrations, not photographs. Every story was verified against at least two independent reputable sources before it was drawn.
+`main.py` is the whole program: it copies the finished poster, `entry.png`, to `/output/entry.png` and verifies the copy byte for byte. No network, no randomness, no clock: two runs produce byte-identical output. The poster is a 1024 × 1024 JPEG (400,438 bytes) composed as an illustrated broadsheet front page, with a 90 px date, a six-figure numbers strip and thirteen illustrated cards, so the day, the key figures and the top stories stay legible at small sizes. Its scenes are editorial illustrations, not photographs. Every story was verified against at least two independent reputable sources before it was drawn.
 
 ## Run it
 
