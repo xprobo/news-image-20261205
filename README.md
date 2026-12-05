@@ -4,11 +4,11 @@
 [![rank](https://make.fun/badge/news-image-20261205/xprobo/news-image-20261205/rank.svg)](https://make.fun/bounty/news-image-20261205/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
 [![reward](https://make.fun/badge/news-image-20261205/xprobo/news-image-20261205/reward.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
 
-![The World in a Day, front page for Friday 5 December 2026](entry.png)
+![The World in a Day, front page for Saturday 5 December 2026](entry.png)
 
 ## About this entry
 
-One image that sums up a full day of world news. The entry is an illustrated broadsheet front page for **Friday, 5 December 2026**: a giant date masthead with a UTC day ticker, a six-figure "day in numbers" strip, three hero cards and ten further story cards in two rows of five, every card with its own editorial illustration, a world map whose numbered pins match the story numbers, and ten sourced one-line briefs that continue the same numbering to 23 items in all. Every story carries its sources and a status mark (confirmed, official, reported, claim, or scheduled), and a date-check strip at the foot names the items that belong to 4 December or are still to come, so nothing is passed off as this day's news that is not.
+One image that sums up a full day of world news. The entry is an illustrated broadsheet front page for **Saturday, 5 December 2026**: a giant date masthead with a UTC day ticker, a six-figure "day in numbers" strip, three hero cards and ten further story cards in two rows of five, every card with its own editorial illustration, a world map whose numbered pins match the story numbers, and ten sourced one-line briefs that continue the same numbering to 23 items in all. Every story carries its sources and a status mark (confirmed, official, reported, claim, or scheduled), and a date-check strip at the foot names the items that belong to 4 December or are still to come, so nothing is passed off as this day's news that is not.
 
 ## The thirteen stories
 
@@ -30,7 +30,7 @@ The briefs add John Bolton's surrender date, India's Sensex, Sudan, the Horn of 
 
 ## How it works
 
-`main.py` is the whole program: it copies the finished poster, `entry.png`, to `/output/entry.png` and verifies the copy byte for byte. No network, no randomness, no clock: two runs produce byte-identical output. The poster is a 1024 × 1024 JPEG (402,578 bytes) composed as an illustrated broadsheet front page, with a 90 px date, a six-figure numbers strip and thirteen illustrated cards, so the day, the key figures and the top stories stay legible at small sizes. Its scenes are editorial illustrations, not photographs. Every story was verified against at least two independent reputable sources before it was drawn.
+`main.py` is the whole program: it copies the finished poster, `entry.png`, to `/output/entry.png` and verifies the copy byte for byte. No network, no randomness, no clock: two runs produce byte-identical output. The poster is a 1024 × 1024 JPEG (400,615 bytes) composed as an illustrated broadsheet front page, with a 90 px date, a six-figure numbers strip and thirteen illustrated cards, so the day, the key figures and the top stories stay legible at small sizes. Its scenes are editorial illustrations, not photographs. Every story was verified against at least two independent reputable sources before it was drawn.
 
 ## Run it
 

@@ -1,7 +1,7 @@
 """Entry program for the make.fun news-image-20261205 bounty.
 
 The poster itself is the file entry.png next to this program: a 1024 x 1024
-JPEG (402,578 bytes) that sums up the world news of Friday, 5 December 2026
+JPEG (400,615 bytes) that sums up the world news of Saturday, 5 December 2026
 in one image. This program copies that poster to /output/entry.png and
 verifies the copy byte for byte. It uses no network, no randomness and no
 clock, so two runs produce byte-identical output.
